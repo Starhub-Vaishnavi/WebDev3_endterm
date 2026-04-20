@@ -1,0 +1,208 @@
+export const demoMembers = [
+  {
+    id: 'm1',
+    name: 'Vaishnavi',
+    role: 'House Captain',
+    avatar: 'V',
+    notItPassesLeft: 5,
+  },
+  {
+    id: 'm2',
+    name: 'Riya',
+    role: 'Snack Auditor',
+    avatar: 'R',
+    notItPassesLeft: 5,
+  },
+  {
+    id: 'm3',
+    name: 'Ananya',
+    role: 'Budget Brain',
+    avatar: 'A',
+    notItPassesLeft: 5,
+  },
+  {
+    id: 'm4',
+    name: 'Kabir',
+    role: 'Calendar Chaos Manager',
+    avatar: 'K',
+    notItPassesLeft: 5,
+  },
+]
+
+export const demoChores = [
+  {
+    id: 'c1',
+    title: 'Clean the kitchen',
+    assignedTo: 'm1',
+    dueDay: 'Monday',
+    dueDate: '2026-04-20',
+    status: 'done',
+    priority: 'High',
+    difficulty: 'Hard',
+    points: 25,
+    notItStatus: 'none',
+  },
+  {
+    id: 'c2',
+    title: 'Take out trash',
+    assignedTo: 'm2',
+    dueDay: 'Tuesday',
+    dueDate: '2026-04-21',
+    status: 'pending',
+    priority: 'Medium',
+    difficulty: 'Easy',
+    points: 8,
+    notItStatus: 'requested',
+    notItUsedBy: 'm2',
+  },
+  {
+    id: 'c3',
+    title: 'Water plants',
+    assignedTo: 'm3',
+    dueDay: 'Wednesday',
+    dueDate: '2026-04-22',
+    status: 'pending',
+    priority: 'Low',
+    difficulty: 'Easy',
+    points: 6,
+    notItStatus: 'none',
+  },
+  {
+    id: 'c4',
+    title: 'Bathroom reset',
+    assignedTo: 'm4',
+    dueDay: 'Friday',
+    dueDate: '2026-04-24',
+    status: 'in-progress',
+    priority: 'High',
+    difficulty: 'Heavy',
+    points: 30,
+    notItStatus: 'none',
+  },
+  {
+    id: 'c5',
+    title: 'Laundry mountain',
+    assignedTo: 'm1',
+    dueDay: 'Saturday',
+    dueDate: '2026-04-25',
+    status: 'pending',
+    priority: 'Medium',
+    difficulty: 'Medium',
+    points: 15,
+    notItStatus: 'none',
+  },
+]
+
+export const demoGroceries = [
+  { id: 'g1', name: 'Milk', quantity: '2 packets', category: 'Breakfast', purchased: false },
+  { id: 'g2', name: 'Detergent', quantity: '1 refill', category: 'Cleaning', purchased: true },
+  { id: 'g3', name: 'Maggi', quantity: '6 packs', category: 'Emergency', purchased: false },
+]
+
+export const demoSnacks = [
+  {
+    id: 's1',
+    name: 'Cold coffee',
+    ownerId: 'm2',
+    visibility: 'Do Not Touch',
+    quantity: 0,
+    status: 'Investigation pending',
+    lastTakenBy: 'Unknown',
+  },
+  {
+    id: 's2',
+    name: 'Oreo stash',
+    ownerId: 'm1',
+    visibility: 'Emergency Only',
+    quantity: 2,
+    status: 'Suspiciously low',
+    lastTakenBy: 'm4',
+  },
+  {
+    id: 's3',
+    name: 'Popcorn',
+    ownerId: 'shared',
+    visibility: 'Shared',
+    quantity: 5,
+    status: 'Safe',
+    lastTakenBy: 'm3',
+  },
+]
+
+export const demoSnackLogs = [
+  {
+    id: 'l1',
+    message: 'Cold coffee went missing. Investigation pending.',
+    userId: 'm2',
+    createdAt: '2026-04-20 09:15',
+  },
+  {
+    id: 'l2',
+    message: 'Kabir admitted one Oreo packet was stress fuel.',
+    userId: 'm4',
+    createdAt: '2026-04-19 22:10',
+  },
+]
+
+export const demoExpenses = [
+  {
+    id: 'e1',
+    title: 'April groceries',
+    amount: 2450,
+    category: 'Groceries',
+    paidBy: 'm1',
+    sharedWith: ['m1', 'm2', 'm3', 'm4'],
+    status: 'unsettled',
+    date: '2026-04-18',
+  },
+  {
+    id: 'e2',
+    title: 'Wi-Fi recharge',
+    amount: 999,
+    category: 'Wi-Fi',
+    paidBy: 'm3',
+    sharedWith: ['m1', 'm2', 'm3', 'm4'],
+    status: 'settled',
+    date: '2026-04-15',
+  },
+  {
+    id: 'e3',
+    title: 'Cleaning supplies',
+    amount: 680,
+    category: 'Cleaning',
+    paidBy: 'm4',
+    sharedWith: ['m1', 'm2', 'm3', 'm4'],
+    status: 'unsettled',
+    date: '2026-04-17',
+  },
+]
+
+export const demoEvents = [
+  {
+    id: 'ev1',
+    title: 'Rent due',
+    date: '2026-04-25',
+    time: '10:00',
+    category: 'Bill',
+    assignedTo: 'm3',
+    repeat: 'Monthly',
+  },
+  {
+    id: 'ev2',
+    title: 'Deep cleaning sprint',
+    date: '2026-04-26',
+    time: '17:00',
+    category: 'Chore',
+    assignedTo: 'm1',
+    repeat: 'Weekly',
+  },
+  {
+    id: 'ev3',
+    title: 'Guests coming',
+    date: '2026-04-23',
+    time: '19:30',
+    category: 'Guest',
+    assignedTo: 'm4',
+    repeat: 'None',
+  },
+]
